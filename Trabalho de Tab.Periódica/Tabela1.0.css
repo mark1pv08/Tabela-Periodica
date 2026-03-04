@@ -1,0 +1,717 @@
+html{
+    /*esconde o scroll horizontal*/
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+body {
+    /*fonte*/
+    font-family: Arial, sans-serif;
+    /*tamanho da fonte*/
+    font-size: large;
+    /*background-color: #000000;*/
+    /*zoom da pagina*/
+    zoom: 100%;
+}
+.retangulo-titulo {
+    /*espessura do retangulo*/
+    padding: 1px;
+    /*pontas arredondadas*/
+    border-radius: 10px;
+    /*cor do retangulo*/
+    background-color: #0059ff;
+    /*borda*/
+    border: 1px solid #0059ff;
+    /*posiçao do texto*/
+    text-align: center;
+    margin-bottom: 20px;
+}
+.titulo-texto {
+    /*cor do texto*/
+    color: #000000;
+    /*trava o texto*/
+    display: inline-block;
+    /*cor do retangulo pequeno*/
+    background-color: #fff;
+    /*espessura do retangulo, tanto o pequeno quanto o grande*/
+    padding: 1px 15px;
+    /*tamanho e cor da borda*/
+    border: 2px #000000;
+    /*pontas arrendondadas*/
+    border-radius: 10px;
+}
+.TabelaInteira{
+    position: absolute;
+    left: 25px;
+    top: 125px;
+}
+p.letra {
+    position: relative;
+    /*tamanho da fonte*/
+    font-size: 30px;
+    /*tipo de posiçao*/
+    display: flex;
+    /* Centraliza horizontalmente */
+    justify-content: center;
+    /* Centraliza verticalmente */
+    /*align-items:center;*/
+    height: 0px;
+    top: -20px;    
+}
+p.nAtom {
+    position: relative;
+    /*posiçao*/
+    top: 2px;
+    text-indent: -35px;
+}
+.elemento1 {
+    position: relative;
+    /*cor do retangulo do elemento*/
+    background-color: #ffae00;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento1#hidrogenio {
+    /*cor do retangulo do elemento*/
+    background-color: #7cda01;
+}
+.elemento2 {
+    position: relative;
+    /*posiçao*/
+    bottom: 438px;
+    left: 74px;
+    /*cor do retangulo do elemento*/
+    background-color: #fcdb1f;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento3 {
+    position: relative;
+    /*posiçao*/
+    bottom: 730px;
+    left: 148px;
+    /*cor do retangulo do elemento*/
+    background-color: #ff7d7d;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+p.nAtom#lantanideos,
+p.nAtom#actinidios{
+    position: relative;
+    /*posiçao*/
+    top: 2px;
+    text-indent: -2px;
+}
+.elemento3#lantanideos{
+    background-color:#81dbff;
+}
+.elemento3#actinidios{
+    background-color: #f692ff;
+}
+.elemento4 {
+    position: relative;
+    /*posiçao*/
+    bottom: 876px;
+    left: 222px;
+    /*cor do retangulo do elemento*/
+    background-color: #ff7d7d;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento5 {
+    position: relative;
+    /*posiçao*/
+    bottom: 1168px;
+    left: 296px;
+    /*cor do retangulo do elemento*/
+    background-color: #ff7d7d;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento6 {
+    position: relative;
+    /*posiçao*/
+    bottom: 1460px;
+    left: 370px;
+    /*cor do retangulo do elemento*/
+    background-color: #ff7d7d;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento7 {
+    position: relative;
+    /*posiçao*/
+    bottom: 1752px;
+    left: 444px;
+    /*cor do retangulo do elemento*/
+    background-color: #ff7d7d;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento8 {
+    position: relative;
+    /*posiçao*/
+    bottom: 2044px;
+    left: 518px;
+    /*cor do retangulo do elemento*/
+    background-color: #ff7d7d;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento9 {
+    position: relative;
+    /*posiçao*/
+    bottom: 2336px;
+    left: 592px;
+    /*cor do retangulo do elemento*/
+    background-color: #ff7d7d;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento10 {
+    position: relative;
+    /*posiçao*/
+    bottom: 2628px;
+    left: 666px;
+    /*cor do retangulo do elemento*/
+    background-color: #ff7d7d;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento11 {
+    position: relative;
+    /*posiçao*/
+    bottom: 2920px;
+    left: 740px;
+    /*cor do retangulo do elemento*/
+    background-color: #ff7d7d;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento12 {
+    position: relative;
+    /*posiçao*/
+    bottom: 3212px;
+    left: 814px;
+    /*cor do retangulo do elemento*/
+    background-color: #ff7d7d;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento13 {
+    position: relative;
+    /*posiçao*/
+    bottom: 3650px;
+    left: 888px;
+    /*cor do retangulo do elemento*/
+    background-color: #9ec9d6;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento13#boro{
+    /*cor*/
+    background-color: #00ad9fce;
+}
+.elemento14 {
+    position: relative;
+    /*posiçao*/
+    bottom: 4088px;
+    left: 962px;
+    /*cor do retangulo do elemento*/
+    background-color: #9ec9d6;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento14#carbono{
+    background-color: #7cda01;
+}
+.elemento14#silicio,
+.elemento14#germanio{
+    background-color: #00ad9fce;
+}
+.elemento15 {
+    position: relative;
+    /*posiçao*/
+    bottom: 4526px;
+    left: 1036px;
+    /*cor do retangulo do elemento*/
+    background-color: #9ec9d6;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento15#nitrogenio,
+.elemento15#fosforo{
+    background-color: #7cda01;
+}
+.elemento15#arsenio,
+.elemento15#antimonio{
+    background-color: #00ad9fce;
+}
+.elemento16 {
+    position: relative;
+    /*posiçao*/
+    bottom: 4964px;
+    left: 1110px;
+    /*cor do retangulo do elemento*/
+    background-color: #9ec9d6;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento16#oxigenio,
+.elemento16#enxofre,
+.elemento16#selenio {
+    background-color: #7cda01
+}
+.elemento16#telurio,
+.elemento16#polonio{
+    background-color: #00ad9fce;
+}
+.elemento17 {
+    position: relative;
+    /*posiçao*/
+    bottom: 5402px;
+    left: 1184px;
+    /*cor do retangulo do elemento*/
+    background-color: #32cfff;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.elemento18 {
+    position: relative;
+    /*posiçao*/
+    bottom: 5913px;
+    left: 1258px;
+    /*cor do retangulo do elemento*/
+    background-color: #0a9bc7;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+}
+.serie1 {
+    position: relative;
+    /*posiçao*/
+    bottom: 5850px;
+    left: 222px;
+    /*cor do retangulo do elemento*/
+    background-color: #81dbff;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+    /*define quadrados em linha*/
+    display: inline-block;
+    line-height: 0.6;
+    margin-right: -1px;
+}
+.serie2 {
+    position: relative;
+    /*posiçao*/
+    bottom: 5857px;
+    left: 222px;
+    /*cor do retangulo do elemento*/
+    background-color: #f692ff;
+    /*tamanho do quadrado*/
+    height: 70px;
+    width: 70px;
+    /*pontas arredondadas*/
+    border-radius: 5px;
+    /*centraliza o texto*/
+    text-align: center;
+    /*distancia na altura*/
+    margin-bottom: -15px;
+    /*define quadrados em linha*/
+    display: inline-block;
+    line-height: 0.6;
+    margin-right: -1px;
+}
+p.nAtoml,
+p.nAtoma {
+    position: relative;
+    /*posiçao*/
+    top: -10px;
+    text-indent: -35px;
+}
+.legenda{
+    position: relative;
+    top: 50px;
+    left: 1385px;
+    font-size: 30px;
+}
+p#n-metais::before {
+    /* Adiciona um conteudo vazio ao elemento pseudo */
+    content: '';
+    /* Torna o elemento pseudo em linha para ficar ao lado do texto */
+    display: inline-block;
+    /*tamanho do quadradinho*/
+    height: 25px;
+    width: 25px;
+    /* Espaço entre o "quadradinho" e o texto */
+    margin-right: 10px;
+    background-color: #7cda01;
+    /*pontas arredondadas*/
+    border-radius: 2px;
+}
+p#alcalinos::before {
+    /* Adiciona um conteudo vazio ao elemento pseudo */
+    content: '';
+    /* Torna o elemento pseudo em linha para ficar ao lado do texto */
+    display: inline-block;
+    /*tamanho do quadradinho*/
+    height: 25px;
+    width: 25px;
+    /* Espaço entre o "quadradinho" e o texto */
+    margin-right: 10px;
+    background-color: #ffae00;
+    /*pontas arredondadas*/
+    border-radius: 2px;
+}
+p#alcalino-terrosos::before {
+    /* Adiciona um conteudo vazio ao elemento pseudo */
+    content: '';
+    /* Torna o elemento pseudo em linha para ficar ao lado do texto */
+    display: inline-block;
+    /*tamanho do quadradinho*/
+    height: 25px;
+    width: 25px;
+    /* Espaço entre o "quadradinho" e o texto */
+    margin-right: 10px;
+    background-color: #fcdb1f;
+    /*pontas arredondadas*/
+    border-radius: 2px;
+}
+p#transicao::before {
+    /* Adiciona um conteudo vazio ao elemento pseudo */
+    content: '';
+    /* Torna o elemento pseudo em linha para ficar ao lado do texto */
+    display: inline-block;
+    /*tamanho do quadradinho*/
+    height: 25px;
+    width: 25px;
+    /* Espaço entre o "quadradinho" e o texto */
+    margin-right: 10px;
+    background-color: #ff7d7d;
+    /*pontas arredondadas*/
+    border-radius: 2px;
+}
+p#outros-metais::before {
+    /* Adiciona um conteudo vazio ao elemento pseudo */
+    content: '';
+    /* Torna o elemento pseudo em linha para ficar ao lado do texto */
+    display: inline-block;
+    /*tamanho do quadradinho*/
+    height: 25px;
+    width: 25px;
+    /* Espaço entre o "quadradinho" e o texto */
+    margin-right: 10px;
+    background-color: #9ec9d6;
+    /*pontas arredondadas*/
+    border-radius: 2px;
+}
+p#semimetais::before {
+    /* Adiciona um conteudo vazio ao elemento pseudo */
+    content: '';
+    /* Torna o elemento pseudo em linha para ficar ao lado do texto */
+    display: inline-block;
+    /*tamanho do quadradinho*/
+    height: 25px;
+    width: 25px;
+    /* Espaço entre o "quadradinho" e o texto */
+    margin-right: 10px;
+    background-color: #00ad9fce;
+    /*pontas arredondadas*/
+    border-radius: 2px;
+}
+p#halogenios::before {
+    /* Adiciona um conteudo vazio ao elemento pseudo */
+    content: '';
+    /* Torna o elemento pseudo em linha para ficar ao lado do texto */
+    display: inline-block;
+    /*tamanho do quadradinho*/
+    height: 25px;
+    width: 25px;
+    /* Espaço entre o "quadradinho" e o texto */
+    margin-right: 10px;
+    background-color: #32cfff;
+    /*pontas arredondadas*/
+    border-radius: 2px;
+}
+p#gases-nobres::before {
+    /* Adiciona um conteudo vazio ao elemento pseudo */
+    content: '';
+    /* Torna o elemento pseudo em linha para ficar ao lado do texto */
+    display: inline-block;
+    /*tamanho do quadradinho*/
+    height: 25px;
+    width: 25px;
+    /* Espaço entre o "quadradinho" e o texto */
+    margin-right: 10px;
+    background-color: #0a9bc7;
+    /*pontas arredondadas*/
+    border-radius: 2px;
+}
+.legenda p#lantanideos::before {
+    /* Adiciona um conteudo vazio ao elemento pseudo */
+    content: '';
+    /* Torna o elemento pseudo em linha para ficar ao lado do texto */
+    display: inline-block;
+    /*tamanho do quadradinho*/
+    height: 25px;
+    width: 25px;
+    /* Espaço entre o "quadradinho" e o texto */
+    margin-right: 10px;
+    background-color: #81dbff;
+    /*pontas arredondadas*/
+    border-radius: 2px;
+}
+.legenda p#actinidios::before {
+    /* Adiciona um conteudo vazio ao elemento pseudo */
+    content: '';
+    /* Torna o elemento pseudo em linha para ficar ao lado do texto */
+    display: inline-block;
+    /*tamanho do quadradinho*/
+    height: 25px;
+    width: 25px;
+    /* Espaço entre o "quadradinho" e o texto */
+    margin-right: 10px;
+    background-color: #f692ff;
+    /*pontas arredondadas*/
+    border-radius: 2px;
+}
+.info {
+    /*esconde a tabela*/
+    visibility: hidden;
+    position: absolute;
+    left: 120px;
+    top: 5px;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 5px;
+    /*traz ele para frente*/
+    z-index: 1;
+    white-space: nowrap;
+    width: 500px;
+    font-size: 15px;
+}
+/*
+
+*/
+/*Açoes para a Tabela*/
+.titulo-texto:hover {
+    color: #0059ff;
+    /* Altera o cursor do mouse para uma mao, indicando que e clicavel */
+    cursor: pointer;
+}
+.elemento1:hover,
+.elemento2:hover,
+.elemento3:hover,
+.elemento4:hover,
+.elemento5:hover,
+.elemento6:hover,
+.elemento7:hover,
+.elemento8:hover,
+.elemento9:hover,
+.elemento10:hover,
+.elemento11:hover,
+.elemento12:hover,
+.elemento13:hover,
+.elemento14:hover,
+.elemento15:hover,
+.elemento16:hover,
+.elemento17:hover,
+.elemento18:hover,
+.serie1:hover,
+.serie2:hover {
+    /* Aumenta a escala em 120% */
+    transform: scale(1.4);
+    /* Coloca o elemento para frente */
+    z-index: 1;
+    transition: transform 0.7s;
+}
+.legenda p:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+.legenda p#n-metais:hover {
+    color: #7cda01;
+}
+.legenda p#alcalinos:hover {
+    color: #ffae00;
+}
+.legenda p#alcalino-terrosos:hover {
+    color: #fcdb1f;
+}
+.legenda p#transicao:hover {
+    color: #ff7d7d;
+}
+.legenda p#outros-metais:hover {
+    color: #9ec9d6;
+}
+.legenda p#semimetais:hover {
+    color: #00ad9fce;
+}
+.legenda p#halogenios:hover {
+    color: #32cfff;
+}
+.legenda p#gases-nobres:hover {
+    color: #0a9bc7;
+}
+.legenda p#lantanideos:hover {
+    color: #81dbff;
+}
+.legenda p#actinidios:hover {
+    color: #f692ff;
+}
+.elemento1:hover .info,
+.elemento2:hover .info,
+.elemento3:hover .info,
+.elemento4:hover .info,
+.elemento5:hover .info,
+.elemento6:hover .info,
+.elemento7:hover .info,
+.elemento8:hover .info,
+.elemento9:hover .info,
+.elemento10:hover .info,
+.elemento11:hover .info,
+.elemento12:hover .info,
+.elemento13:hover .info,
+.elemento14:hover .info,
+.elemento15:hover .info,
+.elemento16:hover .info,
+.elemento17:hover .info,
+.elemento18:hover .info,
+.serie1:hover .info,
+.serie2:hover .info{
+    position: absolute;
+    visibility: visible;
+    left: 120px;
+    top: 5px;
+}
